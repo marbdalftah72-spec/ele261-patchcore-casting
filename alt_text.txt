@@ -1,0 +1,7 @@
+Image 1 (01_cover.png): Cover panel titled "Industrial Defect Detection with PatchCore" for ELE 261 Image Processing. Real sample panels from the project dataset (VisA PCB board and KolektorSDD2 surface) shown as Original, Enhanced, and Ground-truth mask. Key figures: 27,049 images, 42 categories, 6 benchmarks, healthy-only training.
+
+Image 2 (02_pipeline.png): Pipeline diagram: six benchmark sources unified into one manifest, defect-free training split (19,138), Validation (4,078) and Final Test (3,833), Baseline vs Enhanced (CLAHE + Gaussian) preprocessing, PatchCore memory bank, image score and anomaly map outputs, evaluated with Image AUROC, Pixel AUROC, and AUPRO.
+
+Image 3 (03_dataset.png): Dataset breakdown table for MVTec AD, VisA, KolektorSDD2, BTAD, MPDD, and MVTec LOCO AD with categories, counted images, and mask files, totalling 42 categories, 27,049 images, and 7,611 mask files; processed copy 27,048 images in 52 archives.
+
+Image 4 (04_method.png): PatchCore method panel: WideResNet50-2 layer2+layer3 features, 3x3 patch aggregation, greedy coreset keeping 1% of the healthy memory bank, nearest-neighbour anomaly scoring; plus the loader bug fix (per-defect folders, bottle simulation 209/20/63 with 63 masks matched) and the Kaggle v2 run plan. Full GPU results are stated as pending, not claimed.
