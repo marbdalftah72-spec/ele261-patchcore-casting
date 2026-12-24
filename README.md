@@ -1,6 +1,6 @@
 # ele261-patchcore-casting
 
-Software project by Ammar Studio.
+Software project by Ammar Abdelfattah — AI Engineer.
 
 ---
 
